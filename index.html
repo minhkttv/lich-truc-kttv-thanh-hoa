@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hệ Thống Phân Ca Trực Dự Báo Khí Tượng Thủy Văn & Trực Bảo Vệ</title>
+    <title>Hệ Thống Phân Ca Trực Dự Báo Khí Tượng Thủy Văn & Trực Tự quản</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
@@ -144,7 +144,7 @@
                         <i class="fa-solid fa-cloud-sun-rain text-2xl text-sky-300"></i>
                     </div>
                     <div>
-                        <h1 class="text-lg sm:text-xl font-bold tracking-tight">PHÂN CA TRỰC DỰ BÁO KTTV & TRỰC BẢO VỆ CƠ QUAN</h1>
+                        <h1 class="text-lg sm:text-xl font-bold tracking-tight">PHÂN CA TRỰC DỰ BÁO KTTV & TRỰC Tự quản CƠ QUAN</h1>
                         <div class="flex flex-wrap items-center gap-2 mt-0.5">
                             <p class="text-xs text-sky-200">Tổ Dự báo Thủy văn • Tổ Dự báo Khí tượng • Công đoàn (Trực đêm T12–T4)</p>
                             <span id="firebase-sync-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-sky-500/20 text-sky-200 border border-sky-400/30">
@@ -243,7 +243,7 @@
                     </button>
                     <button type="button" id="tab-btn-guard" onclick="window.switchViewTab('guard')" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition flex items-center gap-2">
                         <i class="fa-solid fa-shield-cat text-teal-600"></i>
-                        <span>3. Trực Bảo vệ Cơ quan (T12–T4)</span>
+                        <span>3. Trực Tự quản Cơ quan (T12–T4)</span>
                     </button>
                 </div>
 
@@ -286,7 +286,7 @@
                 </div>
 
                 <div id="guard-guide-bar" class="hidden flex flex-wrap items-center gap-2.5 text-xs text-slate-600">
-                    <span class="font-semibold text-teal-800"><i class="fa-solid fa-shield-halved mr-1"></i>Trực Bảo vệ (19h00 – 07h00):</span>
+                    <span class="font-semibold text-teal-800"><i class="fa-solid fa-shield-halved mr-1"></i>Trực Tự quản (19h00 – 07h00):</span>
                     <span class="px-2 py-0.5 rounded bg-teal-100 text-teal-900 font-bold border border-teal-300">Đ</span><span>1 người / đêm • Nghĩa vụ chia đều 18 CBVC (T12–T4)</span>
                     <span id="guard-season-badge" class="hidden px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-emerald-300 font-semibold">
                         <i class="fa-solid fa-calendar-check mr-1"></i>Đang trong mùa trực T12–T4
@@ -381,14 +381,14 @@
         </section>
 
         <!-- ===================================================================== -->
-        <!-- TAB 3: TRỰC BẢO VỆ CƠ QUAN (CA ĐÊM 19H–07H, T12–T4, 18 CBVC)          -->
+        <!-- TAB 3: TRỰC Tự quản CƠ QUAN (CA ĐÊM 19H–07H, T12–T4, 18 CBVC)          -->
         <!-- ===================================================================== -->
         <section id="view-guard-container" class="hidden space-y-4">
-            <!-- Bảng ma trận chấm trực đêm bảo vệ cơ quan -->
+            <!-- Bảng ma trận chấm trực đêm Tự quản cơ quan -->
             <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
                 <div class="px-4 py-2.5 bg-teal-50/80 border-b border-teal-200 flex flex-wrap items-center justify-between gap-2 no-print">
                     <div class="flex items-center gap-2 text-xs text-teal-950">
-                        <span class="font-bold"><i class="fa-solid fa-moon text-teal-700 mr-1"></i>LỊCH TRỰC ĐÊM BẢO VỆ CƠ QUAN (19H00 – 07H00)</span>
+                        <span class="font-bold"><i class="fa-solid fa-moon text-teal-700 mr-1"></i>LỊCH TRỰC ĐÊM Tự quản CƠ QUAN (19H00 – 07H00)</span>
                         <span class="text-teal-700">• Mỗi đêm 1 CBVC trực, nghĩa vụ chia đều giữa 18 CBVC</span>
                     </div>
                     <div id="guard-role-hint" class="text-xs font-semibold text-teal-800">
@@ -403,7 +403,7 @@
                     </table>
                 </div>
                 <div class="hidden print-only mt-2 text-[10pt] italic">
-                    <strong>Ghi chú:</strong> <strong>Đ</strong>: Trực đêm bảo vệ cơ quan (từ 19h00 ngày hôm trước đến 07h00 ngày hôm sau); Mỗi đêm bố trí 01 CBVC trực; Ô nền xám: Thứ Bảy, Chủ Nhật.
+                    <strong>Ghi chú:</strong> <strong>Đ</strong>: Trực đêm Tự quản cơ quan (từ 19h00 ngày hôm trước đến 07h00 ngày hôm sau); Mỗi đêm bố trí 01 CBVC trực; Ô nền xám: Thứ Bảy, Chủ Nhật.
                 </div>
             </div>
         </section>
@@ -449,7 +449,7 @@
     </main>
 
     <footer class="bg-white border-t border-slate-200 py-3 text-center text-xs text-slate-500 no-print mt-auto">
-        <p>Hệ thống Phân Ca Trực Dự Báo KTTV & Trực Bảo Vệ Cơ Quan • Tự động đồng bộ thời gian thực qua Firebase Realtime Database.</p>
+        <p>Hệ thống Phân Ca Trực Dự Báo KTTV & Trực Tự quản Cơ Quan • Tự động đồng bộ thời gian thực qua Firebase Realtime Database.</p>
     </footer>
 
     <!-- ===================================================================== -->
@@ -629,14 +629,14 @@
         </div>
     </div>
 
-    <!-- 3B. Modal Chọn 18 CBVC Tham Gia Trực Bảo Vệ (Dành cho Tổ trưởng Công đoàn & Admin) -->
+    <!-- 3B. Modal Chọn 18 CBVC Tham Gia Trực Tự quản (Dành cho Tổ trưởng Công đoàn & Admin) -->
     <div id="guard-members-modal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-40 hidden flex items-center justify-center p-4 no-print">
         <div class="bg-white rounded-2xl shadow-xl max-w-2xl w-full overflow-hidden border border-slate-200 flex flex-col max-h-[88vh]">
             <div class="px-5 py-3.5 bg-teal-800 text-white flex items-center justify-between">
                 <div class="flex items-center gap-2">
                     <i class="fa-solid fa-user-check text-teal-300"></i>
                     <div>
-                        <h3 class="font-bold text-base">Danh Sách CBVC Trực Bảo Vệ Cơ Quan (T12–T4)</h3>
+                        <h3 class="font-bold text-base">Danh Sách CBVC Trực Tự quản Cơ Quan (T12–T4)</h3>
                         <p class="text-[11px] text-teal-200">Đánh dấu chọn các CBVC có nghĩa vụ trực đêm (19h00–07h00)</p>
                     </div>
                 </div>
@@ -646,7 +646,7 @@
             </div>
             <div class="p-5 overflow-y-auto space-y-4">
                 <div class="flex items-center justify-between bg-teal-50 border border-teal-200 px-3.5 py-2.5 rounded-xl text-xs">
-                    <span class="text-teal-900 font-semibold">Số lượng CBVC đang tham gia trực bảo vệ:</span>
+                    <span class="text-teal-900 font-semibold">Số lượng CBVC đang tham gia trực Tự quản:</span>
                     <span id="guard-modal-selected-badge" class="px-2.5 py-0.5 rounded-full bg-teal-700 text-white font-bold">18 người</span>
                 </div>
                 <div id="guard-members-checklist" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
@@ -782,7 +782,7 @@
                     <ul class="text-[11px] text-sky-800 space-y-1 pl-1">
                         <li>• <strong>Trưởng ca Thủy văn:</strong> <code class="bg-white px-1.5 py-0.5 rounded border border-sky-300 font-bold text-sky-950 select-all">tv2026</code> (chỉ sửa Dự báo Thủy văn)</li>
                         <li>• <strong>Trưởng ca Khí tượng:</strong> <code class="bg-white px-1.5 py-0.5 rounded border border-sky-300 font-bold text-sky-950 select-all">kt2026</code> (chỉ sửa Dự báo Khí tượng)</li>
-                        <li>• <strong>Tổ trưởng Công đoàn:</strong> <code class="bg-white px-1.5 py-0.5 rounded border border-teal-300 font-bold text-teal-900 select-all">cd2026</code> (chỉ sửa Trực Bảo vệ T12–T4)</li>
+                        <li>• <strong>Tổ trưởng Công đoàn:</strong> <code class="bg-white px-1.5 py-0.5 rounded border border-teal-300 font-bold text-teal-900 select-all">cd2026</code> (chỉ sửa Trực Tự quản T12–T4)</li>
                         <li>• <strong>Quản trị Tổng hợp:</strong> <code class="bg-white px-1.5 py-0.5 rounded border border-sky-300 font-bold text-sky-950 select-all">kttv2026</code> (toàn quyền tất cả các mục)</li>
                     </ul>
                 </div>
@@ -845,7 +845,7 @@
     </div>
 
     <!-- ===================================================================== -->
-    <!-- JAVASCRIPT: BẢO TOÀN DỮ LIỆU CŨ + TÍCH HỢP TRỰC BẢO VỆ (18 CBVC)      -->
+    <!-- JAVASCRIPT: BẢO TOÀN DỮ LIỆU CŨ + TÍCH HỢP TRỰC Tự quản (18 CBVC)      -->
     <!-- ===================================================================== -->
     <script>
         (function() {
@@ -857,7 +857,7 @@
             const DEFAULT_PASSWORDS = {
                 hydro: 'tv2026',    // Trưởng ca Thủy văn
                 meteo: 'kt2026',    // Trưởng ca Khí tượng
-                union: 'cd2026',    // Tổ trưởng Công đoàn (Trực Bảo vệ T12–T4)
+                union: 'cd2026',    // Tổ trưởng Công đoàn (Trực Tự quản T12–T4)
                 admin: 'kttv2026'   // Quản trị Tổng hợp
             };
             const AUTO_LOCK_DURATION_SEC = 15 * 60;
@@ -1115,7 +1115,7 @@
                 }
             }
 
-            // Ghi cục bộ riêng nhánh trực bảo vệ cơ quan (không đụng vào lịch dự báo KTTV)
+            // Ghi cục bộ riêng nhánh trực Tự quản cơ quan (không đụng vào lịch dự báo KTTV)
             function saveGuardScheduleToStorage(targetDates = null, includeStaff = false) {
                 const datesToSync = targetDates || getActiveDateList();
                 saveLocalSnapshot();
@@ -1200,7 +1200,7 @@
                     return false;
                 }
                 if (!canEditGuard()) {
-                    showToast(`Bạn đang mở quyền ${getRoleDisplayName(appState.activeRole)}. Chỉ Tổ trưởng Công đoàn (cd2026) hoặc Quản trị mới được phân trực bảo vệ!`, 'warning');
+                    showToast(`Bạn đang mở quyền ${getRoleDisplayName(appState.activeRole)}. Chỉ Tổ trưởng Công đoàn (cd2026) hoặc Quản trị mới được phân trực Tự quản!`, 'warning');
                     return false;
                 }
                 resetAutoLockTimer();
@@ -1310,17 +1310,17 @@
                         btnPresets.classList.add('opacity-60');
                     } else if (role === 'union') {
                         unlockedBar.className = 'flex items-center gap-1.5 bg-teal-500/35 border border-teal-300/50 px-2.5 py-1.5 rounded-xl';
-                        unlockedHintText.textContent = 'Đang mở khóa Tổ trưởng Công đoàn (Chỉ chỉnh sửa Tab 3: Trực Bảo vệ)';
+                        unlockedHintText.textContent = 'Đang mở khóa Tổ trưởng Công đoàn (Chỉ chỉnh sửa Tab 3: Trực Tự quản)';
                         btnAutoLabel.textContent = isGuardTab ? 'Chia đều tự động (18 CBVC)' : 'Phân ca tự động';
-                        btnClearLabel.textContent = isGuardTab ? 'Xóa lịch Bảo vệ' : 'Xóa trắng lịch';
+                        btnClearLabel.textContent = isGuardTab ? 'Xóa lịch Tự quản' : 'Xóa trắng lịch';
                         bulkWeatherControls.classList.add('opacity-50');
                         btnStaff.classList.add('opacity-60');
                         btnPresets.classList.add('opacity-60');
                     } else {
                         unlockedBar.className = 'flex items-center gap-1.5 bg-emerald-500/25 border border-emerald-300/40 px-2.5 py-1.5 rounded-xl';
-                        unlockedHintText.textContent = 'Quyền Quản trị: Chỉnh sửa toàn bộ Dự báo KTTV & Trực Bảo vệ';
+                        unlockedHintText.textContent = 'Quyền Quản trị: Chỉnh sửa toàn bộ Dự báo KTTV & Trực Tự quản';
                         btnAutoLabel.textContent = isGuardTab ? 'Chia đều tự động (18 CBVC)' : 'Phân ca tự động';
-                        btnClearLabel.textContent = isGuardTab ? 'Xóa lịch Bảo vệ' : 'Xóa trắng lịch';
+                        btnClearLabel.textContent = isGuardTab ? 'Xóa lịch Tự quản' : 'Xóa trắng lịch';
                         bulkWeatherControls.classList.remove('opacity-50');
                         btnStaff.classList.remove('opacity-60');
                         btnPresets.classList.remove('opacity-60');
@@ -1335,7 +1335,7 @@
                     btnStaff.classList.add('opacity-70');
                     btnPresets.classList.add('opacity-70');
                     btnAutoLabel.textContent = isGuardTab ? 'Chia đều tự động (18 CBVC)' : 'Phân ca tự động';
-                    btnClearLabel.textContent = isGuardTab ? 'Xóa lịch Bảo vệ' : 'Xóa trắng lịch';
+                    btnClearLabel.textContent = isGuardTab ? 'Xóa lịch Tự quản' : 'Xóa trắng lịch';
                 }
             }
 
@@ -1381,7 +1381,7 @@
                 if (matchedRole) {
                     appState.activeRole = matchedRole;
                     window.closeModal('unlock-modal');
-                    // Nếu Tổ trưởng Công đoàn đăng nhập, tự động chuyển sang Tab Trực Bảo vệ nếu đang ở tab khác
+                    // Nếu Tổ trưởng Công đoàn đăng nhập, tự động chuyển sang Tab Trực Tự quản nếu đang ở tab khác
                     if (matchedRole === 'union' && appState.activeTab !== 'guard') {
                         window.switchViewTab('guard');
                     } else {
@@ -1749,7 +1749,7 @@
                     btnGuard.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold bg-white text-teal-800 shadow-sm transition flex items-center gap-2';
                     viewGuard.classList.remove('hidden');
                     guideGuard.classList.remove('hidden');
-                    printLabel.textContent = 'In Lịch Trực Bảo Vệ';
+                    printLabel.textContent = 'In Lịch Trực Tự quản';
                 }
 
                 updateAuthUI();
@@ -1785,7 +1785,7 @@
 
                             if (guardId && nList.includes(guardId)) {
                                 const teamLabel = team === 'meteo' ? 'Khí tượng' : 'Thủy văn';
-                                const msg = `Trùng trực Ca Đêm Dự báo ${teamLabel} và Trực đêm bảo vệ (19h–07h)`;
+                                const msg = `Trùng trực Ca Đêm Dự báo ${teamLabel} và Trực đêm Tự quản (19h–07h)`;
                                 warnings[`${dStr}_${team}Night_${guardId}`] = msg;
                                 warnings[`${dStr}_guard_${guardId}`] = msg;
                                 totalConflicts++;
@@ -1814,7 +1814,7 @@
                         const prevStr = dates[i - 1];
                         if (appState.guardSchedule && appState.guardSchedule[prevStr] === guardId) {
                             const prevWarn = warnings[`${dStr}_guard_${guardId}`];
-                            const consecMsg = 'Trực đêm bảo vệ 2 đêm liên tiếp';
+                            const consecMsg = 'Trực đêm Tự quản 2 đêm liên tiếp';
                             warnings[`${dStr}_guard_${guardId}`] = prevWarn ? `${prevWarn}; ${consecMsg}` : consecMsg;
                             totalConflicts++;
                         }
@@ -1823,12 +1823,12 @@
                 return { warnings, totalConflicts };
             }
 
-            // Phân ca tự động cho Trực Bảo vệ cơ quan (chạy sau khi đã có lịch trực đêm KTTV, chia đều 18 CBVC)
+            // Phân ca tự động cho Trực Tự quản cơ quan (chạy sau khi đã có lịch trực đêm KTTV, chia đều 18 CBVC)
             function autoAssignGuardSchedule(dates) {
                 if (!requireGuardPermission()) return;
                 const eligibleMembers = appState.staff.filter(s => s.guardEligible !== false);
                 if (eligibleMembers.length === 0) {
-                    showToast('Chưa có CBVC nào được chọn trong danh sách trực bảo vệ!', 'warning');
+                    showToast('Chưa có CBVC nào được chọn trong danh sách trực Tự quản!', 'warning');
                     return;
                 }
 
@@ -1876,12 +1876,12 @@
                         const sa = stats[a.id];
                         const sb = stats[b.id];
 
-                        // 1. Ưu tiên tuyệt đối tránh trùng trực đêm bảo vệ với người đang trực Ca Đêm Dự báo KTTV cùng đêm
+                        // 1. Ưu tiên tuyệt đối tránh trùng trực đêm Tự quản với người đang trực Ca Đêm Dự báo KTTV cùng đêm
                         const overlapA = isOnForecastNight(a.id) ? 10000 : 0;
                         const overlapB = isOnForecastNight(b.id) ? 10000 : 0;
                         if (overlapA !== overlapB) return overlapA - overlapB;
 
-                        // 2. Tránh xếp trực bảo vệ 2 đêm liên tiếp hoặc cách 1 đêm
+                        // 2. Tránh xếp trực Tự quản 2 đêm liên tiếp hoặc cách 1 đêm
                         const consecA = (prevDateStr && sa.lastGuardDate === prevDateStr)
                             ? 1000
                             : ((prevPrevDateStr && sa.lastGuardDate === prevPrevDateStr) ? 200 : 0);
@@ -1890,7 +1890,7 @@
                             : ((prevPrevDateStr && sb.lastGuardDate === prevPrevDateStr) ? 200 : 0);
                         if (consecA !== consecB) return consecA - consecB;
 
-                        // 3. Hạn chế dồn trực bảo vệ đêm nay nếu vừa trực Ca Đêm Dự báo KTTV đêm trước
+                        // 3. Hạn chế dồn trực Tự quản đêm nay nếu vừa trực Ca Đêm Dự báo KTTV đêm trước
                         const prevNightA = wasOnPrevForecastNight(a.id) ? 400 : 0;
                         const prevNightB = wasOnPrevForecastNight(b.id) ? 400 : 0;
                         if (prevNightA !== prevNightB) return prevNightA - prevNightB;
@@ -1917,11 +1917,11 @@
 
                 if (fallbackOverlapCount > 0) {
                     showToast(
-                        `Đã xếp tự động trực bảo vệ (ưu tiên tránh trùng ca đêm KTTV), còn ${fallbackOverlapCount} đêm bất khả kháng bị trùng — vui lòng rà soát ô viền đỏ.`,
+                        `Đã xếp tự động trực Tự quản (ưu tiên tránh trùng ca đêm KTTV), còn ${fallbackOverlapCount} đêm bất khả kháng bị trùng — vui lòng rà soát ô viền đỏ.`,
                         'warning'
                     );
                 } else {
-                    showToast(`Đã chia đều lịch trực đêm bảo vệ (19h–07h) cho ${eligibleMembers.length} CBVC và tránh trùng ca đêm KTTV!`, 'success');
+                    showToast(`Đã chia đều lịch trực đêm Tự quản (19h–07h) cho ${eligibleMembers.length} CBVC và tránh trùng ca đêm KTTV!`, 'success');
                 }
             }
 
@@ -1935,7 +1935,7 @@
                 const dates = getActiveDateList();
                 if (dates.length === 0) return;
 
-                // Nếu đang ở Tab 3 (Trực Bảo vệ) hoặc đang đăng nhập quyền Tổ trưởng Công đoàn
+                // Nếu đang ở Tab 3 (Trực Tự quản) hoặc đang đăng nhập quyền Tổ trưởng Công đoàn
                 if (appState.activeTab === 'guard' || appState.activeRole === 'union') {
                     autoAssignGuardSchedule(dates);
                     return;
@@ -2036,8 +2036,8 @@
                 if (isGuardMode) {
                     if (!requireGuardPermission()) return;
                     openConfirmModal(
-                        'Xóa trắng lịch Trực Bảo vệ cơ quan?',
-                        'Toàn bộ dấu tích trực đêm bảo vệ (19h–07h) trong khoảng ngày đang chọn sẽ được xóa sạch. Lịch dự báo KTTV được giữ nguyên.',
+                        'Xóa trắng lịch Trực Tự quản cơ quan?',
+                        'Toàn bộ dấu tích trực đêm Tự quản (19h–07h) trong khoảng ngày đang chọn sẽ được xóa sạch. Lịch dự báo KTTV được giữ nguyên.',
                         function() {
                             const dates = getActiveDateList();
                             dates.forEach(d => {
@@ -2045,7 +2045,7 @@
                             });
                             saveGuardScheduleToStorage(dates, false);
                             renderAll();
-                            showToast('Đã xóa trắng lịch trực bảo vệ cơ quan.', 'info');
+                            showToast('Đã xóa trắng lịch trực Tự quản cơ quan.', 'info');
                         }
                     );
                     return;
@@ -2472,7 +2472,7 @@
                 });
             }
 
-            // --- TAB 3: TRỰC BẢO VỆ CƠ QUAN (19H–07H, T12–T4, 18 CBVC) ---
+            // --- TAB 3: TRỰC Tự quản CƠ QUAN (19H–07H, T12–T4, 18 CBVC) ---
             function renderGuardView() {
                 const thead = document.getElementById('guard-thead');
                 const tbody = document.getElementById('guard-tbody');
@@ -2602,7 +2602,7 @@
 
                         let tip = `${member.name} • Đêm ${formatDisplayDate(dateStr)} (19h–07h)`;
                         if (warnGuard) tip = `Cảnh báo: ${warnGuard}`;
-                        else if (isConsecutiveNight) tip = 'Cảnh báo: Trực đêm bảo vệ 2 đêm liên tiếp!';
+                        else if (isConsecutiveNight) tip = 'Cảnh báo: Trực đêm Tự quản 2 đêm liên tiếp!';
                         else if (isOverlapForecastNight) tip = 'Cảnh báo: Trùng với lịch trực Ca Đêm Dự báo KTTV!';
                         else if (guardEditable) tip += ' (Click để gán / hủy trực đêm này)';
 
@@ -2658,14 +2658,14 @@
                     const conflictText = document.getElementById('conflict-count-text');
                     if (missingNights > 0) {
                         conflictBadge.classList.remove('hidden');
-                        conflictText.textContent = `Còn ${missingNights} đêm chưa bố trí cán bộ trực bảo vệ cơ quan (19h–07h)`;
+                        conflictText.textContent = `Còn ${missingNights} đêm chưa bố trí cán bộ trực Tự quản cơ quan (19h–07h)`;
                     } else {
                         conflictBadge.classList.add('hidden');
                     }
                 }
             }
 
-            // Click ô ngày trong Tab Trực Bảo vệ: gán người đó trực đêm (1 người/đêm) hoặc hủy nếu đang chọn
+            // Click ô ngày trong Tab Trực Tự quản: gán người đó trực đêm (1 người/đêm) hoặc hủy nếu đang chọn
             window.toggleGuardCell = function(dateStr, staffId) {
                 if (!requireGuardPermission()) return;
                 if (appState.guardSchedule[dateStr] === staffId) {
@@ -2989,7 +2989,7 @@
                 );
             };
 
-            // Modal Chọn 18 CBVC Trực Bảo vệ (Tổ trưởng Công đoàn & Admin)
+            // Modal Chọn 18 CBVC Trực Tự quản (Tổ trưởng Công đoàn & Admin)
             window.openGuardMembersModal = function() {
                 if (!requireGuardPermission()) return;
                 renderGuardMembersChecklist();
@@ -3047,7 +3047,7 @@
                 saveGuardScheduleToStorage([], true);
                 renderGuardMembersChecklist();
                 renderAll();
-                showToast(`Đã chọn tất cả ${appState.staff.length} CBVC tham gia trực bảo vệ.`, 'success');
+                showToast(`Đã chọn tất cả ${appState.staff.length} CBVC tham gia trực Tự quản.`, 'success');
             };
 
             // Modal Định mức mặc định (Chỉ Admin)
@@ -3099,7 +3099,7 @@
 
                 if (appState.activeTab === 'guard') {
                     if (unitEl) unitEl.textContent = 'CÔNG ĐOÀN CƠ SỞ';
-                    if (titleEl) titleEl.textContent = 'LỊCH TRỰC ĐÊM BẢO VỆ CƠ QUAN (19H00 – 07H00)';
+                    if (titleEl) titleEl.textContent = 'LỊCH TRỰC ĐÊM Tự quản CƠ QUAN (19H00 – 07H00)';
                     if (signForecast) signForecast.classList.remove('print-only');
                     if (signGuard) signGuard.classList.add('print-only');
                 } else {
@@ -3179,7 +3179,7 @@
                     ].join(',') + '\n';
                 });
 
-                csv += '\nBẢNG 3: LỊCH TRỰC ĐÊM BẢO VỆ CƠ QUAN (19H00 - 07H00)\n';
+                csv += '\nBẢNG 3: LỊCH TRỰC ĐÊM Tự quản CƠ QUAN (19H00 - 07H00)\n';
                 csv += ['STT', 'Tổ chuyên môn', 'Họ và tên', ...dateHeaders, 'Trực T7/CN', 'Tổng đêm trong kỳ', 'Lũy kế toàn mùa'].join(',') + '\n';
 
                 const cumMap = {};
@@ -3214,7 +3214,7 @@
                 document.body.removeChild(link);
                 URL.revokeObjectURL(url);
 
-                showToast('Đã xuất file Excel (CSV UTF-8) gồm cả 3 bảng (Dự báo & Bảo vệ)!', 'success');
+                showToast('Đã xuất file Excel (CSV UTF-8) gồm cả 3 bảng (Dự báo & Tự quản)!', 'success');
             };
 
             // ==========================================
